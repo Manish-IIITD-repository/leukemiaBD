@@ -3,7 +3,8 @@
 Welcome to the official documentation for **LeukemiaBD**, a comprehensive, manually curated resource of potential biomarker candidates for leukemia. Biomarkers are essential for the effective management of leukemia, providing critical information for early detection, monitoring disease progression, and predicting treatment outcomes.
 
 ---
-
+##Citation
+zonedo:-(https://doi.org/10.5281/zenodo.20094997)
 ## About the Platform
 
 LeukemiaBD was developed to provide a centralized repository for researchers and clinicians studying leukemia biomarkers. The data is curated from extensive research to assist in identifying and validating unique markers across various leukemia subtypes.
